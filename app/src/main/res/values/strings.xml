@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="guardian_invite">Invite a trusted person</string>
+<string name="guardian_exposure">Check my own exposure</string>
+<string name="guardian_status_ok">✓  %1$s</string>
+<string name="guardian_status_review">!  %1$s</string>
+<string name="guardian_permission_count">%1$s • %2$d apps</string>
+<string name="guardian_live_status">LIVE DEVICE STATUS • %1$s\nLast audit: %2$s\nAutomatic audits: %3$s</string>
+<string name="guardian_not_recorded">Not recorded</string>
+<string name="guardian_disabled">Disabled</string>
+<string name="guardian_scheduled">Scheduled (Android may delay)</string>
+</resources>

@@ -11,7 +11,7 @@ final class SixthSense {
   JSONObject old=new JSONObject(p.getString("sixth_snapshot","{}")), next=new JSONObject();
   boolean enrolled=p.contains("sixth_snapshot");
   int score=0; List<String> events=new ArrayList<>();
-  for(PackageInfo a:pm.getInstalledPackages(PackageManager.GET_PERMISSIONS)){
+  for(PackageInfo a:VisiblePackages.list(c,PackageManager.GET_PERMISSIONS)){
    JSONObject item=new JSONObject(); long v=Build.VERSION.SDK_INT>=28?a.getLongVersionCode():a.versionCode;
    item.put("version",v);
    TreeSet<String> granted=new TreeSet<>();
